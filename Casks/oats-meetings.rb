@@ -16,12 +16,13 @@ cask "oats-meetings" do
 
   # The app is ad-hoc signed, not notarized: without this macOS quarantines a downloaded copy.
   # Remove once releases are notarized with a Developer ID.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Oats Meetings.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Oats Meetings.app"],
+        writable_paths: ["Oats Meetings.app"], writable_base: :appdir, must_succeed: false
   end
 
   zap trash: [
-    "~/Library/Application Support/oats-meetings-rs",
     "~/.config/oats-meetings-rs",
+    "~/Library/Application Support/oats-meetings-rs",
   ]
 end
