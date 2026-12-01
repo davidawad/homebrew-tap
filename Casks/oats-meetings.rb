@@ -1,7 +1,7 @@
 # Homebrew cask for Oats Meetings. Filled by ci/make-cask.sh; lives in the tap as Casks/oats-meetings.rb.
 cask "oats-meetings" do
-  version "0.2.0"
-  sha256 "36e5a0eabef4639534343ed4516e245b8aa1f1e19a1fcd01f6f7de83a8652cff"
+  version "0.3.0"
+  sha256 "94d507a14cae175423a92d48f74266752fc65ed7afaf5c383a9f80f4c6e2baa0"
 
   url "https://github.com/davidawad/oats-meetings-rs/releases/download/v#{version}/Oats-Meetings-#{version}-arm64.zip"
   name "Oats Meetings"
