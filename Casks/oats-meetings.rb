@@ -1,14 +1,21 @@
 # Homebrew cask for Oats Meetings. Filled by ci/make-cask.sh; lives in the tap as Casks/oats-meetings.rb.
 cask "oats-meetings" do
   version "0.4.0"
-  sha256 "17983eee62e059080c36fc529b0705a9d9db70146b21bd50af95adca0b650774"
+  on_arm do
+    sha256 "17983eee62e059080c36fc529b0705a9d9db70146b21bd50af95adca0b650774"
 
-  url "https://github.com/davidawad/oats-meetings-rs/releases/download/v#{version}/Oats-Meetings-#{version}-arm64.zip"
+    url "https://github.com/davidawad/oats-meetings-rs/releases/download/v#{version}/Oats-Meetings-#{version}-arm64.zip"
+  end
+  on_intel do
+    sha256 "686415ec38787209a3e4725582b5330672b1bb27bc81af836ca9b3e5a5bc1b4a"
+
+    url "https://github.com/davidawad/oats-meetings-rs/releases/download/v#{version}/Oats-Meetings-#{version}-x86_64.zip"
+  end
+
   name "Oats Meetings"
   desc "Local meeting recorder and transcriber"
   homepage "https://github.com/davidawad/oats-meetings-rs"
 
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Oats Meetings.app"
