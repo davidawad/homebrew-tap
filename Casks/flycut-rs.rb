@@ -1,6 +1,6 @@
 cask "flycut-rs" do
-  version "0.3.2"
-  sha256 "260ca35fd6f5b7156175e92a57276aaa0cbf20f81f73456ddaeefcc2630cecb4"
+  version "0.4.0"
+  sha256 "67839a3798ca1c1f3782c9214086592b8620c82dc03218cee30d144e58ba5008"
 
   url "https://github.com/davidawad/flycut-rs/releases/download/v#{version}/FlyCut-rs-#{version}-aarch64-apple-darwin.zip"
   name "Flycut-rs"
