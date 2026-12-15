@@ -8,7 +8,7 @@ cask "flycut-rs" do
   homepage "https://github.com/davidawad/flycut-rs"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "FlyCut-rs.app"
   binary "#{appdir}/FlyCut-rs.app/Contents/MacOS/flycut-rs"
